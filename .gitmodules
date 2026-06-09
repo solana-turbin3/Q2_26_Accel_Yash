@@ -4,3 +4,6 @@
 [submodule "vault_whitelist_transfer_hook"]
 	path = vault_whitelist_transfer_hook
 	url = https://github.com/yashwankhade5/vault_whitelist_transfer_hook.git
+[submodule "accel_anchor-escrow"]
+	path = accel_anchor-escrow
+	url = https://github.com/yashwankhade5/accel_anchor-escrow.git

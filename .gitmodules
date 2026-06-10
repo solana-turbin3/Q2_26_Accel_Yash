@@ -7,3 +7,6 @@
 [submodule "accel_anchor-escrow"]
 	path = accel_anchor-escrow
 	url = https://github.com/yashwankhade5/accel_anchor-escrow.git
+[submodule "accel-p-escrow"]
+	path = accel-p-escrow
+	url = https://github.com/yashwankhade5/accel-p-escrow.git

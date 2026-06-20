@@ -10,3 +10,6 @@
 [submodule "accel-p-escrow"]
 	path = accel-p-escrow
 	url = https://github.com/yashwankhade5/accel-p-escrow.git
+[submodule "magicblock-vrf"]
+	path = magicblock-vrf
+	url = https://github.com/yashwankhade5/magicblock-vrf.git

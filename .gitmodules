@@ -13,3 +13,6 @@
 [submodule "magicblock-vrf"]
 	path = magicblock-vrf
 	url = https://github.com/yashwankhade5/magicblock-vrf.git
+[submodule "rust-challenge"]
+	path = rust-challenge
+	url = https://github.com/yashwankhade5/rust-challenge.git

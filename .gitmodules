@@ -22,3 +22,6 @@
 [submodule "pinocchio-fundraiser"]
 	path = pinocchio-fundraiser
 	url = https://github.com/yashwankhade5/pinocchio-fundraiser.git
+[submodule "capstone"]
+	path = capstone
+	url = https://github.com/yashwankhade5/Latch-game.git

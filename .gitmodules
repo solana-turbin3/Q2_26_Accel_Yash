@@ -19,3 +19,6 @@
 [submodule "solana-oracle-challenge"]
 	path = solana-oracle-challenge
 	url = https://github.com/yashwankhade5/solana-oracle-challenge.git
+[submodule "pinocchio-fundraiser"]
+	path = pinocchio-fundraiser
+	url = https://github.com/yashwankhade5/pinocchio-fundraiser.git

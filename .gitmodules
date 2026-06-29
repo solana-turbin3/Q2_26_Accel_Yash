@@ -16,3 +16,6 @@
 [submodule "rust-challenge"]
 	path = rust-challenge
 	url = https://github.com/yashwankhade5/rust-challenge.git
+[submodule "solana-oracle-challenge"]
+	path = solana-oracle-challenge
+	url = https://github.com/yashwankhade5/solana-oracle-challenge.git
